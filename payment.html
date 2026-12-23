@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Способы оплаты обучения</title>
+    <link rel="stylesheet" type="text/css" href="pmnt.css">
+</head>
+<body>
+    <body id="top">
+    <header>
+        <nav class="navbar">
+            <a href="#top" class="logo"><img src="images/logo.png" alt="logo-img"></a>
+            <ul class="navbar-list">
+                <li class="nav-item">
+                    <div class="course-plan">
+                        <button class="planbtn"><span>Тип обучения</span>
+                            <img src="images/arrow-down.svg" alt="arrow" class="planbtn-arrow">
+                        </button>
+                        <div class="dropdown-content">
+                            <a href="/index.html" class="gbtn">В группе</a>
+                            <a href="/kids-plan.html" class="kbtn">Для детей</a>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="/index.html#materials">Полезные материалы</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contacts">Наши контакты</a>
+                </li>
+            </ul>
+            <button class="menu-icon" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav"><img src="images/menu-icon.svg" alt="Menu"></button>
+            <aside id="mobileNav" class="mobile-nav" aria-hidden="true">
+                <button class="close-mobile-nav" type="button" aria-label="Закрыть меню">
+                    <img src="images/close-menu-nav.svg" alt="closemobilenav">
+                </button>
+                    <ul class="mobile-nav-list">
+                        <li><a href="/index.html" class="mobile-nav-link">В группе</a></li>
+                        <li><a href="/kids-plan.html" class="mobile-nav-link">Для детей</a></li>
+                        <li><a href="/index.html#materials" class="mobile-nav-link">Полезные материалы</a></li>
+                        <li><a href="#contacts" class="mobile-nav-link">Наши контакты</a></li>
+                    </ul>
+            </aside>
+        </nav>
+    </header>
+    <main>
+        <div class="pmthds">
+            <h3 class="methodstxt">Способы оплаты обучения в нашей школе</h3>
+            <ul class="pmthds-list">
+                <li class="pmthds-item">
+                    <div class="mtdstxt-1">
+                        <h5>Оплата картой на сайте</h5>
+                    </div>
+                    <div class="mtdstxt-2">
+                        <p>Вы можете оплатить обучение максимально удобно и безопасно на сайте. Если вам нужен быстрый и безопасный способ оплаты именно картой ⎯ это ваш вариант!</p>
+                    </div>
+                    <button class="pmthdsbtn pmtds-1" data-url="https://example.com">Оформить</button>
+                </li>
+
+                <li class="pmthds-item">
+                    <div class="mtdstxt-1">
+                        <h5>Оплата криптовалютой</h5>
+                    </div>
+                    <div class="mtdstxt-2">
+                        <p>Этот способ оплаты подойдёт для молодого поколения, у которого бюджет есть на криптокошельке, для тех, кто хочет оставаться максимально анонимным в сети, при оплате. Если вы именно такой ⎯ смело выбирайте этот вариант без раздумий</p>
+                    </div>
+                    <button class="pmthdsbtn pmtds-2" data-url="https://example.com">Оформить</button>
+                </li>
+
+                <li class="pmthds-item">
+                    <div class="mtdstxt-1">
+                        <h5>Оплата картой другой страны</h5>
+                    </div>
+                    <div class="mtdstxt-2">
+                        <p>Вы живёте за пределами нашей страны, не можете произвести оплату картой нашей страны, но имеете иностранную, либо же вы иностранец? Тогда этот способ оплаты подойдёт вам</p>
+                    </div>
+                    <button class="pmthdsbtn pmtds-3" data-url="https://example.com">Оформить</button>
+                </li>
+            </ul>
+        </div>
+    </main>
+        <footer>
+        <div class="atxtftr">
+            <div class="fstd">
+                <h5>Для студентов</h5>
+                <a href="/payment.html">Оплата учёбы</a>
+                <a href="#">Подарочные сертификаты</a>
+            </div>
+            <div class="ftchrs">
+                <h5>Для преподавателей</h5>
+                <a href="#">Центр преподавателей</a>
+                <a href="#">Вакансии</a>
+            </div>
+            <div class="abts">
+                <h5>О школе</h5>
+                <a href="#">Про нас</a>
+                <a href="#">Отзывы</a>
+            </div>
+            <div class="conts" id="contacts">
+                <h5>Контакты</h5>
+                <h6>0 800 888 888</h6>
+            </div>
+        </div>
+        <hr>
+        <div class="htxtftr">
+            <h6>© SayItEasy 2026</h6>
+            <a href="https://github.com/Selfabstraction" target="_blank" rel="noopener noreferrer">
+                <h6>Dev - Selfabstraction</h6>
+            </a>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="paymentjs.js"></script>
+</body>
+</html>

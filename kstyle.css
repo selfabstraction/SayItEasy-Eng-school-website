@@ -1,0 +1,645 @@
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    interpolate-size: allow-keywords;
+    --second-gray-color: rgb(112, 112, 112);
+    --darker-gray-color: rgb(89, 89, 89);
+    --main-blue-color: rgb(0, 10, 152);
+    --second-blue-color: rgb(49, 108, 226);
+    --third-blue-color: rgb(49, 96, 226);
+}
+
+/* Header */
+
+header {
+    position: static;
+    background-color: transparent;
+    height: 100px;
+    width: 100%;
+    z-index: 8;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0;
+    text-align: center;
+    font-size: 20px;
+}
+
+
+/* Navbar */
+
+/* Mobile Nav */
+
+.menu-icon,
+.mobile-nav {
+    display: none;
+}
+
+
+.navbar {
+    display: flex;
+    height: 100px;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.navbar ul {
+    position: relative;
+    list-style: none;
+}
+
+.navbar-list {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 300;
+    font-style: italic;
+    line-height: 1.2;
+}
+
+.nav-item a {
+    color: var(--second-gray-color);
+    text-decoration: none;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 70%;
+    flex-shrink: 0;
+    background-color: var(--main-blue-color);
+    border-radius: 50px;
+    box-shadow: -4px 4.5px 9px rgba(0, 0, 0, 0.3);
+    margin: 0 20px 0 0;
+    padding: 8px 8px;
+}
+
+.logo img {
+    display: block;
+    height: 40%;
+    width: auto;
+    object-fit: contain;
+    margin: 10px 30px;
+}
+
+
+/* Navbar Dropdown list */
+
+.course-plan {
+    position: relative;
+    display: inline-block;
+}
+
+.planbtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background-color: transparent;
+    border: none;
+    color: var(--second-gray-color);
+    font-size: 20px;
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 300;
+    font-style: italic;
+    cursor: pointer;
+}
+
+.planbtn-arrow {
+    width: 15px;
+    height: auto;
+    transition: transform 0.2s ease;
+}
+
+.course-plan:hover .planbtn-arrow {
+    transform: rotate(180deg);
+}
+
+.course-plan {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 180px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 10;
+    padding: 10px;
+    background-clip: content-box;
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 16px;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px 14px;
+    color: var(--darker-gray-color);
+    text-decoration: none;
+}
+
+.dropdown-content a:hover {
+    background-color: #f2f2f2;
+}
+
+.course-plan:hover .dropdown-content {
+    display: block;
+}
+
+
+/* Text About Plans */
+
+.plantxtdiv {
+    display: block;
+    margin: auto;
+    min-height: 300px;
+    width: 90%;
+    margin-top: 5%;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);   
+}
+
+.plantxtdiv h3 {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.pstvechars {
+    position: relative;
+    margin-top: 40px;
+}
+
+.txtkdspln {
+    font-size: 16px;
+}
+
+.plantxt-ul {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 6px;
+    width: 95%;
+    list-style: none;
+}
+
+.plantxtul-item p {
+    font-size: 16px;
+}
+
+.undhdrtxt {
+    width: 100%;
+    text-align: center;
+    margin: 30px auto;
+    font-size: 20px;
+}
+
+
+/* Prices */
+
+.plan-prices {
+    display: block;
+    min-height: 750px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.planprice-list {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-direction: row;
+    margin-top: 5%;
+    gap: 50px;
+    list-style: none;
+    width: 100%;
+}
+
+.priceul-item {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 0;
+    padding: 30px 30px 40px 30px;
+    border-radius: 16px;
+    background-color: var(--second-blue-color);
+    font-size: 15px;
+    color: white;
+}
+
+.priceul-item:hover {
+    transform: scale(1.1);
+    transition: 0.15s;
+}
+
+.price-text {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    margin-top: 30px;
+    margin-bottom: 20pxqx;
+}
+
+.btxt {
+    text-align: center;
+    min-height: 100px;
+}
+
+.price-text p {
+    margin-top: 20px;
+    line-height: 1.5;
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 300;
+}
+
+.pricebtn {
+    display: grid;
+    place-items: center;
+    min-height: 50px;
+    width: 100%;
+    text-align: center;
+    margin-top: auto;
+    border: none;
+    background-color: white;
+    border-radius: 30px;
+    line-height: 1.5;
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 600;
+    color: #000000;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.pricen {
+    text-align: center;
+    margin-top: 85px;
+    font-size: 14px;
+    line-height: 1.5;
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 400;
+}
+
+
+/* Footer */
+
+footer {
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    min-height: 280px;
+    width: 100%;
+    margin-bottom: 0;
+    padding: 40px 65px 0 65px;
+    background-color: var(--third-blue-color);
+    margin-top: 200px;
+    color: white;
+    border-radius: 30px 30px 0 0;
+}
+
+.atxtftr {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    text-align: start;
+    width: 95%;
+    margin-bottom: 40px;
+    line-height: 1.5;
+}
+
+footer hr {
+    color: white;
+    opacity: .25;
+    margin: 16px 0;
+}
+
+.htxtftr {
+    margin-top: 25px;
+}
+
+.htxtftr h6 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-weight: 500;
+    line-height: 1.2;
+    font-size: 16px;
+}
+
+.htxtftr a {
+    text-decoration: none;
+    color: white;
+}
+
+.fstd {
+    display: flex;
+    flex-direction: column;
+}
+
+.ftchrs {
+    display: flex;
+    flex-direction: column;
+}
+
+.abts {
+    display: flex;
+    flex-direction: column;
+}
+
+.conts {
+    display: flex;
+    flex-direction: column;
+}
+
+.conts h6 {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.atxtftr a {
+    text-decoration: none;
+    color: white;
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 300;
+}
+
+.atxtftr h5 {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.atxtftr a:hover {
+    color: rgb(227, 227, 227);
+}
+
+.menu-icon {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    width: 40px;
+    height: 40px;
+    z-index: 10;
+}
+
+.menu-icon img {
+    width: 100%;
+    height: 100%;
+}
+
+
+/* Adaptation */
+
+@media (min-width: 320px) and (max-width: 767px) {
+    .navbar {
+        justify-content: space-between;
+    }
+    .navbar-list {
+        display: none;
+    }
+
+    .logo {
+        height: 55%;
+    }
+
+    .menu-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .mobile-nav {
+        display: flex;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        max-height: 85vh;
+        overflow-y: auto;
+        background-color: #ffffff;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+        padding: 24px;
+        z-index: 1050;
+        flex-direction: column;
+        gap: 20px;
+        transform: translateY(-100%);
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: transform 0.3s ease, opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .mobile-nav.is-open {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+    }
+    
+    .mobile-nav-list {
+        text-align: center;
+        list-style: none;
+        align-items: center;
+        width: 90%;
+    }
+
+    .mobile-nav-list a {
+        color: black;
+        text-decoration: none;
+    }
+    
+    .close-mobile-nav {
+        position: absolute;
+        top: 16px;
+        right: 16px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 0;
+        width: 40px;
+        height: 40px;
+    }
+
+    .close-mobile-nav img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .undhdrtxt {
+        font-size: 17px;
+    }
+
+    .planprice-list {
+        flex-direction: column;
+    }
+
+    .plantxtdiv {
+        margin-bottom: 700px;
+    }
+
+    .plantxtdiv h3 {
+        font-size: 15px;
+    }
+
+    .txtkdspln {
+        font-size: 12px;
+    }
+
+    .plantxtul-item p {
+        font-size: 12px;
+    }
+
+    .priceul-item:hover {
+        transform: none;
+    }
+
+    .pricen {
+        margin-top: 10px;
+        font-size: 12px;
+        margin-bottom: 70px;
+    }
+
+    .atxtftr {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .fstd, .ftchrs,
+    .abts, .conts {
+        align-items: center;
+    }
+
+    .htxtftr {
+        margin-top: 10px;
+        text-align: center;
+    }
+
+    .atxtftr a:hover {
+        color: rgb(227, 227, 227);
+    }
+
+    footer {
+        margin-top: auto;
+        height: auto;
+        width: 100%;
+        margin-bottom: 0;
+        padding: 20px 20px 16px 20px;
+    }
+
+    .btxt h3 {
+        font-size: 16px;
+    }
+
+    .btxt h5 {
+        font-size: 14px;
+    }
+
+    .price-text p {
+        font-size: 12px;
+    }
+
+    .price-text {
+        margin-bottom: 20px;
+        margin-top: 20px;
+    }
+
+    .planprice-list {
+        gap: 15px;
+    }
+
+    .plan-prices {
+        margin-top: -600px;
+    }
+}
+
+@media (min-width: 767px) and (max-width: 1024px) {
+    .prices {
+        height: auto;
+        min-height: 0;
+    }
+
+    .pricelist-ul {
+        gap: 25px;
+    }
+
+    .price-item {
+        padding: 25px;
+    }
+
+    .price-item:hover {
+        transform: none;
+    }
+
+    .price-text {
+        margin-top: 15px;
+    }
+
+    .btxt {
+        height: auto;
+    }
+
+    .btxt h3 {
+        font-size: 18px
+    }
+
+    .btxt h5 {
+        font-size: 14px;
+    }
+
+    .price-text p {
+        margin-top: 15px;
+        padding-top: 15px;
+        margin-bottom: 20px;
+        line-height: 1.4;
+        font-size: 12px;
+    }
+
+    .pricebtn {
+        width: 100%;
+        min-height: 45px;
+        font-size: 14px;
+    }
+
+    .pricen {
+        font-size: 14px;
+    }
+}
